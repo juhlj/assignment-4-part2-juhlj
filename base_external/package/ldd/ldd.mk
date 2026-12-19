@@ -3,7 +3,8 @@
 # LDD
 #
 ###############################################################
-LDD_VERSION = 'd5bd8c87f05476829c2a7396b02d1b6996026e46'
+LDD_VERSION = 'eb5e6ee7d3163668dfab1e5b9284e37bcff95ae1'
+
 LDD_SITE = 'git@github.com:juhlj/aeld-assignment-7-ldd3-juhlj'
 LDD_SITE_METHOD = git
 LDD_LICENSE = GPL-2.0
