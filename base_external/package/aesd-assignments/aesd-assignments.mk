@@ -13,7 +13,6 @@ AESD_ASSIGNMENTS_VERSION = '4402506658c4a00673c2785bd485e9e12bde15bc'
 AESD_ASSIGNMENTS_SITE = 'git@github.com:juhlj/assignment-5-juhlj.git'
 AESD_ASSIGNMENTS_SITE_METHOD = git
 AESD_ASSIGNMENTS_GIT_SUBMODULES = YES
-
 define AESD_ASSIGNMENTS_BUILD_CMDS
 	$(MAKE) $(TARGET_CONFIGURE_OPTS) -C $(@D)/finder-app default
 	$(MAKE) $(TARGET_CONFIGURE_OPTS) -C $(@D)/server default
@@ -32,3 +31,4 @@ define AESD_ASSIGNMENTS_INSTALL_TARGET_CMDS
 endef
 
 $(eval $(generic-package))
+
