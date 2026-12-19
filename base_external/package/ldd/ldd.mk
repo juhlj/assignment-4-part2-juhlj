@@ -3,7 +3,7 @@
 # LDD
 #
 ###############################################################
-LDD_VERSION = 'eb5e6ee7d3163668dfab1e5b9284e37bcff95ae1'
+LDD_VERSION = origin/master
 
 LDD_SITE = 'git@github.com:juhlj/aeld-assignment-7-ldd3-juhlj'
 LDD_SITE_METHOD = git
